@@ -1,0 +1,32 @@
+*{
+  background-color: azure;
+  color: black;
+}
+.movielist{
+  display: flow;
+  place-items: center; 
+  text-align: center;
+}
+
+h1{
+  text-align: center;
+}
+
+input{
+  margin-top: 50px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  border: none;
+  background-color: rgb(172, 189, 192);
+  border-radius: 5px;
+}
+
+button{
+  margin-top: 20px;
+  padding: 8px;
+  border: none;
+  border-radius: 10px;
+  background-color: red;
+  color: white;
+}
